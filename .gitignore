@@ -3,3 +3,5 @@ untitled.txt
 .ipynb_checkpoints/
 .env
 .worktrees/
+.wrangler/
+.dev.vars*

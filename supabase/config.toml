@@ -1,0 +1,6 @@
+project_id = "yoboxtdpntsjmhdcfulu"
+
+# Endpoint público do formulário: a função faz a própria proteção
+# (allowlist de origem, honeypot, rate limit, validação). Não precisa de JWT.
+[functions.enviar-contato]
+verify_jwt = false
