@@ -8,10 +8,11 @@ import { parsePhoneNumberFromString } from "npm:libphonenumber-js@1/max";
 
 // ─── CONFIGURAÇÃO ──────────────────────────────────────────────────────────────
 // >>> Quando o site tiver domínio próprio, adicione aqui (ex.: "https://www.dramarinacosta.com.br").
-const ORIGENS_PERMITIDAS: string[] = [];
-// Deploy do Cloudflare (dra-marina.<sua-conta>.workers.dev) e testes locais.
+const ORIGENS_PERMITIDAS: string[] = [
+  "https://dra-marina-site.eag-digital-ia.workers.dev", // deploy atual no Cloudflare
+];
+// Testes locais.
 const ORIGENS_REGEX: RegExp[] = [
-  /^https:\/\/dra-marina\.[a-z0-9-]+\.workers\.dev$/,
   /^http:\/\/(localhost|127\.0\.0\.1)(:\d{1,5})?$/,
 ];
 
